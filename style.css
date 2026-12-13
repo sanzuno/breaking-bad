@@ -12,7 +12,7 @@
 }
 
 :root {
-    --bg-color: #292108;
+    --bg-color: #271f09;
     --second-bg-color: #423a11;
     --text-color: #ededed;
     --main-color: #f0e400;
@@ -76,7 +76,7 @@ section {
     display: flex;
     align-items: center;
     padding: 0 9%;
-    background: url('./assets/about.png') no-repeat;
+    background: url('./assets/pinterest.png') no-repeat;
     background-size: cover;
     background-position: center;
 }
