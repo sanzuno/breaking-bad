@@ -76,13 +76,18 @@ section {
     display: flex;
     align-items: center;
     padding: 0 9%;
-    background: url('./assets/pinterest.png') no-repeat;
+    background: url('./assets/image.jpg') no-repeat;
     background-size: cover;
     background-position: center;
 }
 
+.how {
+    color: var(--text-color);
+}
+
 .home-content {
     max-width: 60rem;
+    margin-top: 100px;
 }
 
 .home-content h1 {
@@ -189,6 +194,7 @@ span {
 }
 .about-img {
     position: relative;
+    height: 25rem;
     width: 25rem;
     border-radius: 50%;
     display: flex;
