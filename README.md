@@ -25,7 +25,7 @@ this is only for tickets by YSWS
 ---
 
 ## How to Run
-
+https://sanzuno.github.io/breaking-bad/
 Visit the live website:
 
 ---
@@ -41,7 +41,7 @@ All rights belong to their respective copyright and trademark owners.
 ---
 
 ## AI Usage
-
+none
 None.
 
 ---
