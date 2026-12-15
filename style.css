@@ -202,7 +202,7 @@ span {
 }
 
 .about-img img {
-    width: 190%;
+    width: 300%;
 
 }
 
@@ -223,3 +223,83 @@ span {
     display: inline-block;
 }
 
+.grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+}
+
+.maincasts {
+    padding: clamp( 2.5rem, 7vm, 6rem ) 0;
+    background: var(--bg-color);
+    border-top: 1px var(--main-color);
+}
+
+h2 {
+    margin: 0;
+    font-size: 6rem;
+    line-height: 1.2;
+}
+
+.cast-number {
+    display: block;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+    margin-top: 1rem;
+}
+
+.cast img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    background-color: var(--second-bg-color);
+    border: 2px var(--main-color);
+    transition: border-color .2s;
+}
+
+.cast h3 {
+    line-height: 1.2;
+    font-size: 3rem;
+    margin: .75rem 0 .25rem;
+}
+
+.cast p {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--text-color);
+
+
+}
+
+span {
+    font-size: 4rem;
+}
+.cast:hover img {
+    border-color: var(--main-color);
+
+}
+
+.btn-box.btns {
+    display: inline-block;
+}
+
+@media (max-width: 60rem) {
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .cast img {
+        transition: none;
+    }
+    html {
+        scroll-behavior: auto;
+    }
+}
