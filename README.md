@@ -47,3 +47,4 @@ None.
 ---
 
 ## Screenshot
+<img width="1920" height="1080" alt="{C5DF2DBD-954C-4B14-AA15-83B37FDF54B8}" src="https://github.com/user-attachments/assets/73f7c244-8987-40df-bb51-f8f257a9224d" />
